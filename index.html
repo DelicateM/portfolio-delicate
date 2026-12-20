@@ -4,404 +4,488 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101d2b">
+    <meta name="theme-color" content="#F4EEFF">
     <meta name="description"
-        content="Portfolio of Delicate Matsilele — AI, Python, automation, data and business technology.">
-    <title>Delicate Matsilele | AI, Data & Business Technology</title>
+        content="Portfolio of Delicate Matsilele — Information Systems, Business Analysis, Data and AI projects.">
+    <title>Delicate Matsilele | Portfolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="CSS/styles.css">
+    <script src="JavaScript/index.js" defer></script>
 </head>
 
 <body>
+
     <header class="site-header">
-        <a class="brand" href="#home" aria-label="Delicate Matsilele home">
-            <span class="brand-mark">DM</span>
-            <span>DELICATE MATSILELE</span>
-        </a>
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="wordmark" href="#home">Delicate<span>.</span></a>
 
-        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-            <span></span><span></span>
-        </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-        <nav class="main-nav" aria-label="Main navigation">
-            <a href="#about">About</a>
-            <a href="#skills">Expertise</a>
-            <a href="#projects">Projects</a>
-            <a href="#credentials">Education</a>
-            <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#certifications">Certifications</a>
+                <a class="nav-contact" href="#contact">Let's connect</a>
+            </div>
         </nav>
     </header>
 
     <main>
-        <section class="hero section-shell" id="home">
-            <div class="hero-copy">
-                <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO · 2026</p>
-                <h1>Turning ideas into <span>intelligent solutions.</span></h1>
-                <p class="hero-lede">
-                    I work at the intersection of AI, data and business technology — building practical digital tools
-                    and exploring how technology can solve real problems.
+
+        <!-- HERO -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+                <p class="eyebrow">INFORMATION SYSTEMS · BUSINESS · TECHNOLOGY</p>
+
+                <h1>
+                    Hello, I'm<br>
+                    <span>Delicate Matsilele.</span>
+                </h1>
+
+                <p class="hero-description">
+                    I enjoy exploring the space where technology, business and
+                    problem-solving meet. I build practical projects, work with data
+                    and explore how AI can make everyday processes better.
                 </p>
 
                 <div class="hero-actions">
-                    <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-                    <a class="text-link" href="Assets/Delicate_Matsilele_AI_Engineer_CV.pdf" target="_blank">Download CV
-                        <span>↓</span></a>
+                    <a class="button button-primary" href="#projects">Explore my work</a>
+                    <a class="button button-outline" href="#contact">Get in touch</a>
                 </div>
 
-                <div class="hero-focus">
-                    <span>FOCUS AREAS</span>
-                    <p>Artificial Intelligence <i>·</i> Python <i>·</i> Automation <i>·</i> Business Analysis</p>
-                </div>
-            </div>
-
-            <div class="hero-panel" aria-label="Portfolio focus areas">
-                <div class="panel-top">
-                    <span>BUILDING WITH PURPOSE</span>
-                    <span class="panel-spark">✳</span>
-                </div>
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
-
-                <div class="core-card">
-                    <span class="core-icon">✳</span>
-                    <strong>Technology<br>meets business.</strong>
-                    <small>Curiosity → Capability → Impact</small>
-                </div>
-
-                <div class="float-tag tag-ai">AI & APIs</div>
-                <div class="float-tag tag-data">Data</div>
-                <div class="float-tag tag-process">Processes</div>
-
-                <div class="panel-bottom">
-                    <span>LEARN · BUILD · IMPROVE</span>
-                    <span>01 / 05</span>
-                </div>
-            </div>
-
-            <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
-        </section>
-
-        <section class="intro section-shell section-pad" id="about">
-            <div class="section-label"><span>01</span> / ABOUT</div>
-            <div class="intro-content">
-                <p class="section-kicker">A business-minded technologist</p>
-                <h2>Curious by nature.<br><span>Practical by design.</span></h2>
-
-                <div class="intro-columns">
-                    <p>
-                        I’m Delicate Matsilele, a technology-focused BCom student at the University of South Africa,
-                        majoring in Information Systems and Business Management. I also hold a Higher Certificate in
-                        Marketing.
-                    </p>
-                    <p>
-                        My interests span AI-enabled applications, Python, data and process improvement. I enjoy
-                        learning independently, experimenting with new tools and turning what I learn into working
-                        projects.
-                    </p>
-                </div>
+                <p class="hero-note">Curious by nature. Always learning. Building with purpose.</p>
             </div>
         </section>
 
-        <section class="skills-section section-pad" id="skills">
-            <div class="section-shell">
-                <div class="section-label"><span>02</span> / EXPERTISE</div>
-
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="container">
                 <div class="section-heading">
-                    <div>
-                        <p class="section-kicker">What I work with</p>
-                        <h2>Skills & capabilities</h2>
-                    </div>
-                    <p class="heading-note">A growing toolkit shaped by coursework, certifications and hands-on
-                        projects.</p>
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+                    <h2>More than a list of skills.</h2>
                 </div>
 
-                <div class="skill-grid">
-                    <article class="skill-card">
-                        <div class="skill-number">01</div>
-                        <div class="skill-icon">⌘</div>
+                <div class="about-layout">
+                    <div class="about-copy">
+                        <p>
+                            I'm an Information Systems and Business Management student
+                            at the University of South Africa, with an interest in
+                            business analysis, data, automation and artificial intelligence.
+                        </p>
+
+                        <p>
+                            My approach combines business thinking with a practical
+                            interest in technology. I enjoy understanding a problem,
+                            exploring possible solutions and turning ideas into working
+                            projects.
+                        </p>
+
+                        <p>
+                            Through independent projects and continuous learning, I've
+                            been developing my skills in Python, web technologies,
+                            AI integrations and data-focused problem-solving.
+                        </p>
+                    </div>
+
+                    <aside class="about-note">
+                        <p class="note-label">WHAT I'M INTERESTED IN</p>
+                        <p>Artificial Intelligence</p>
+                        <p>Business Analysis</p>
+                        <p>Data & Automation</p>
+                        <p>Technology & Innovation</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section section-tinted" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2>Things I've been building.</h2>
+                    <p class="section-intro">
+                        A selection of projects exploring AI, Python, web development
+                        and practical problem-solving.
+                    </p>
+                </div>
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Images/project-signal-workflow.svg" alt="Project Signal workflow illustration"
+                                loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <p class="project-type">PYTHON · STREAMLIT · DATA</p>
+                            <h3>Project Signal</h3>
+                            <p>
+                                A practical exploration of data quality, responsible
+                                application building and the consequences of AI.
+                                The project brings together data investigation and
+                                responsible technology concepts.
+                            </p>
+                            <div class="tag-list">
+                                <span>Python</span>
+                                <span>Streamlit</span>
+                                <span>Data analysis</span>
+                            </div>
+                            <a class="text-link" href="project-signal.html">
+                                View project <span>→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Images/Screenshot_20251210_154809_Chrome.jpg"
+                                alt="MindEase wellness chatbot interface" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <p class="project-type">AI · WEB DEVELOPMENT</p>
+                            <h3>MindEase</h3>
+                            <p>
+                                An AI-powered wellness chatbot built using the SheCodes
+                                AI API. It features a conversational interface designed
+                                to make interacting with the application feel simple
+                                and approachable.
+                            </p>
+                            <div class="tag-list">
+                                <span>AI API</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a class="text-link" href="https://wellness-mindease.netlify.app/" target="_blank"
+                                rel="noopener noreferrer">
+                                View live project <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image project-placeholder">
+                            <span>JOB APPLICATION TOOL</span>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-type">PYTHON · STREAMLIT</p>
+                            <h3>Job Application Pre-Check Tracker</h3>
+                            <p>
+                                A state-driven Python application that guides users
+                                through a profile collection process and provides
+                                a confidence assessment based on the information supplied.
+                            </p>
+                            <div class="tag-list">
+                                <span>Python</span>
+                                <span>Streamlit</span>
+                                <span>Logic</span>
+                            </div>
+                            <a class="text-link" href="job-tracker.html">
+                                View project <span>→</span>
+                            </a>
+                            <a class="secondary-link"
+                                href="https://github.com/DelicateM/Job-Application-PreCheck-Tracker" target="_blank"
+                                rel="noopener noreferrer">
+                                GitHub repository ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Images/poem.jpg.jpg" alt="Poems with AI project" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <p class="project-type">GENERATIVE AI · WEB DEVELOPMENT</p>
+                            <h3>Poetic Robot</h3>
+                            <p>
+                                An AI poetry project that explores creative writing
+                                through an interactive web experience.
+                            </p>
+                            <div class="tag-list">
+                                <span>AI integration</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a class="text-link" href="https://poems-with-ai.netlify.app/" target="_blank"
+                                rel="noopener noreferrer">
+                                View live project <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Images/weather.jpg.jpg" alt="Weather application project" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <p class="project-type">WEB DEVELOPMENT · API</p>
+                            <h3>Weather Spy</h3>
+                            <p>
+                                A weather application that uses an API to retrieve
+                                and display weather information through a simple
+                                web interface.
+                            </p>
+                            <div class="tag-list">
+                                <span>JavaScript</span>
+                                <span>API</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                            <a class="text-link" href="https://isimo-se-zulu.netlify.app/" target="_blank"
+                                rel="noopener noreferrer">
+                                View live project <span>↗</span>
+                            </a>
+                            <a class="secondary-link" href="https://github.com/DelicateM/isimo-sezulu-by-Delicate"
+                                target="_blank" rel="noopener noreferrer">
+                                GitHub repository ↗
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MY TOOLKIT</p>
+                    <h2>Skills & technologies.</h2>
+                    <p class="section-intro">
+                        Tools and areas I've explored through coursework,
+                        certifications and hands-on projects.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-group">
                         <h3>Programming & Web</h3>
-                        <p>Python · JavaScript · HTML · CSS</p>
-                        <small>Building interfaces, scripts and practical applications.</small>
-                    </article>
+                        <ul>
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
 
-                    <article class="skill-card">
-                        <div class="skill-number">02</div>
-                        <div class="skill-icon">✳</div>
-                        <h3>AI & Integration</h3>
-                        <p>AI APIs · Generative AI · Agentic AI concepts</p>
-                        <small>Exploring AI-powered experiences and API integrations.</small>
-                    </article>
+                    <div class="skill-group">
+                        <h3>Data & Business</h3>
+                        <ul>
+                            <li>Data analysis fundamentals</li>
+                            <li>Business analysis</li>
+                            <li>Process mapping</li>
+                            <li>Requirements gathering</li>
+                            <li>Microsoft Excel</li>
+                            <li>Power BI fundamentals</li>
+                        </ul>
+                    </div>
 
-                    <article class="skill-card">
-                        <div class="skill-number">03</div>
-                        <div class="skill-icon">▥</div>
-                        <h3>Data & Cloud</h3>
-                        <p>Python data work · Power BI · Oracle Cloud foundations</p>
-                        <small>Working with data concepts, visualisation and cloud fundamentals.</small>
-                    </article>
+                    <div class="skill-group">
+                        <h3>Artificial Intelligence</h3>
+                        <ul>
+                            <li>Generative AI</li>
+                            <li>Agentic AI concepts</li>
+                            <li>AI API integration</li>
+                            <li>Prompt design</li>
+                            <li>Responsible AI concepts</li>
+                        </ul>
+                    </div>
 
-                    <article class="skill-card">
-                        <div class="skill-number">04</div>
-                        <div class="skill-icon">◎</div>
-                        <h3>Business Analysis</h3>
-                        <p>Requirements · Process analysis · Improvement</p>
-                        <small>Connecting business needs with technology-led solutions.</small>
-                    </article>
+                    <div class="skill-group">
+                        <h3>Cloud & Tools</h3>
+                        <ul>
+                            <li>Oracle Cloud Infrastructure</li>
+                            <li>Git & GitHub</li>
+                            <li>Streamlit</li>
+                            <li>Netlify</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section class="projects-section section-pad section-shell" id="projects">
-            <div class="section-label"><span>03</span> / SELECTED WORK</div>
-
-            <div class="section-heading">
-                <div>
-                    <p class="section-kicker">Ideas made tangible</p>
-                    <h2>Featured projects</h2>
-                </div>
-                <p class="heading-note">
-                    Selected applications and case studies showing how I explore AI, Python, data and business problems.
-                </p>
-            </div>
-
-            <div class="project-grid">
-                <article class="project-card project-featured">
-                    <a class="project-image image-signal" href="project-signal.html">
-                        <img src="Images/project-signal-workflow.svg" alt="Project Signal workflow">
-                        <span class="image-open">CASE STUDY ↗</span>
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>PYTHON · STREAMLIT · DATA</span><span>01 / 05</span></div>
-                        <h3>Project Signal</h3>
-                        <p>A three-part project covering data investigation, an operational triage app, and responsible
-                            AI principles including evidence, validation and human oversight.</p>
-                        <div class="tech-tags"><span>Python</span><span>Streamlit</span><span>Data
-                                quality</span><span>Responsible AI</span></div>
-                        <div class="project-links">
-                            <a href="project-signal.html">Read case study ↗</a>
-                            <a href="https://github.com/DelicateM" target="_blank" rel="noopener">GitHub profile ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <a class="project-image image-mindease" href="mindease.html">
-                        <img src="Images/Screenshot_20251210_154809_Chrome.jpg" alt="MindEase AI chatbot screenshot">
-                        <span class="image-open">CASE STUDY ↗</span>
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>AI APPLICATION</span><span>02 / 05</span></div>
-                        <h3>MindEase</h3>
-                        <p>An AI-powered wellness chatbot with a conversational interface, exploring an approachable
-                            experience built around an AI API.</p>
-                        <div class="tech-tags"><span>AI API</span><span>JavaScript</span><span>HTML / CSS</span></div>
-                        <div class="project-links">
-                            <a href="mindease.html">Read case study ↗</a>
-                            <a href="https://wellness-mindease.netlify.app/" target="_blank" rel="noopener">Live
-                                application ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-visual tracker-visual">
-                        <span class="visual-label">PYTHON · STREAMLIT</span>
-                        <div class="tracker-window">
-                            <div class="window-dots">● ● ●</div>
-                            <div class="tracker-line long"></div>
-                            <div class="tracker-line medium"></div>
-                            <div class="tracker-chip">PROFILE CHECK</div>
-                            <div class="tracker-line short"></div>
-                            <div class="tracker-bars"><i></i><i></i><i></i><i></i></div>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-meta"><span>PYTHON APPLICATION</span><span>03 / 05</span></div>
-                        <h3>Job Application Pre-Check Tracker</h3>
-                        <p>A Streamlit assistant that collects profile information through a state-driven workflow and
-                            presents a confidence assessment.</p>
-                        <div class="tech-tags"><span>Python</span><span>Streamlit</span><span>Workflow logic</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="job-tracker.html">Read case study ↗</a>
-                            <a href="https://github.com/DelicateM/Job-Application-PreCheck-Tracker" target="_blank"
-                                rel="noopener">Source code ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <a class="project-image image-poem" href="poetic-robot.html">
-                        <img src="Images/poem.jpg.jpg" alt="Poetic Robot AI poem generator screenshot">
-                        <span class="image-open">CASE STUDY ↗</span>
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>GENERATIVE AI</span><span>04 / 05</span></div>
-                        <h3>Poetic Robot</h3>
-                        <p>A creative web application that generates poems based on a user's topic or emotion, using an
-                            AI-powered workflow.</p>
-                        <div class="tech-tags"><span>AI API</span><span>JavaScript</span><span>CSS</span></div>
-                        <div class="project-links">
-                            <a href="poetic-robot.html">Read case study ↗</a>
-                            <a href="https://poems-with-ai.netlify.app/" target="_blank" rel="noopener">Live application
-                                ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <a class="project-image image-weather" href="https://isimo-se-zulu.netlify.app/" target="_blank"
-                        rel="noopener">
-                        <img src="Images/weather.jpg.jpg" alt="Weather Spy application screenshot">
-                        <span class="image-open">VIEW LIVE ↗</span>
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>WEB APPLICATION</span><span>05 / 05</span></div>
-                        <h3>Weather Spy</h3>
-                        <p>A weather application presenting a seven-day outlook for a selected city, including
-                            temperature, wind and precipitation information.</p>
-                        <div class="tech-tags"><span>JavaScript</span><span>API integration</span><span>HTML /
-                                CSS</span></div>
-                        <div class="project-links">
-                            <a href="https://isimo-se-zulu.netlify.app/" target="_blank" rel="noopener">Live application
-                                ↗</a>
-                            <a href="https://github.com/DelicateM/isimo-sezulu-by-Delicate" target="_blank"
-                                rel="noopener">Source code ↗</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-            <div class="more-work">
-                <p>Additional work includes a world clock and a shopping-list application.</p>
-                <a href="https://github.com/DelicateM" target="_blank" rel="noopener">Explore GitHub profile ↗</a>
-            </div>
-        </section>
-
-        <section class="credentials-section section-pad" id="credentials">
-            <div class="section-shell">
-                <div class="section-label"><span>04</span> / EDUCATION</div>
-
+        <!-- EDUCATION -->
+        <section class="section section-tinted" id="education">
+            <div class="container">
                 <div class="section-heading">
-                    <div>
-                        <p class="section-kicker">Learning in progress</p>
-                        <h2>Education & credentials</h2>
-                    </div>
-                    <p class="heading-note">Formal study and industry learning supporting my interest in technology and
-                        business.</p>
+                    <p class="eyebrow">MY BACKGROUND</p>
+                    <h2>Education.</h2>
                 </div>
 
-                <div class="credential-layout">
-                    <div class="education-card">
-                        <span class="credential-type">UNIVERSITY EDUCATION</span>
-                        <h3>Bachelor of Commerce</h3>
-                        <p class="credential-sub">Information Systems & Business Management</p>
-                        <p>University of South Africa (UNISA)</p>
-                        <span class="credential-year">Expected 2027</span>
-                        <div class="credential-divider"></div>
-                        <h3>Higher Certificate in Marketing</h3>
-                        <p>University of South Africa (UNISA)</p>
-                        <span class="credential-year">2023</span>
-                    </div>
+                <div class="education-list">
+                    <article class="education-card">
+                        <div class="education-top">
+                            <div>
+                                <h3>Bachelor of Commerce</h3>
+                                <p class="education-major">
+                                    Information Systems & Business Management
+                                </p>
+                            </div>
+                            <span class="education-date">Expected 2027</span>
+                        </div>
+                        <p class="education-institution">
+                            University of South Africa (UNISA)
+                        </p>
+                    </article>
 
-                    <div class="cert-list">
-                        <div class="cert-item"><span class="cert-mark">MS</span>
+                    <article class="education-card">
+                        <div class="education-top">
                             <div>
-                                <h3>Career Essentials in Business Analysis</h3>
-                                <p>Microsoft & LinkedIn · 2026</p>
+                                <h3>Higher Certificate</h3>
+                                <p class="education-major">Marketing</p>
                             </div>
+                            <span class="education-date">2023</span>
                         </div>
-                        <div class="cert-item"><span class="cert-mark">AI</span>
-                            <div>
-                                <h3>Generative AI</h3>
-                                <p>LinkedIn Learning · 2026</p>
-                            </div>
-                        </div>
-                        <div class="cert-item"><span class="cert-mark">AI</span>
-                            <div>
-                                <h3>Agentic AI</h3>
-                                <p>LinkedIn Learning · 2026</p>
-                            </div>
-                        </div>
-                        <div class="cert-item"><span class="cert-mark">IBM</span>
-                            <div>
-                                <h3>Introduction to AI</h3>
-                                <p>Cisco & IBM · 2025</p>
-                            </div>
-                        </div>
-                        <div class="cert-item"><span class="cert-mark">OCI</span>
-                            <div>
-                                <h3>Oracle Cloud Infrastructure Foundations Associate</h3>
-                                <p>Oracle · 2025</p>
-                            </div>
-                        </div>
-                        <div class="cert-item"><span class="cert-mark">SC</span>
-                            <div>
-                                <h3>Advanced Web Development</h3>
-                                <p>SheCodes · 2024</p>
-                            </div>
-                        </div>
-                    </div>
+                        <p class="education-institution">
+                            University of South Africa (UNISA)
+                        </p>
+                    </article>
                 </div>
-
-                <p class="credential-note">Credentials listed here reflect completed learning. Individual verification
-                    links can be added alongside certificates when available.</p>
             </div>
         </section>
 
-        <section class="contact-section section-pad section-shell" id="contact">
-            <div class="section-label"><span>05</span> / CONTACT</div>
+        <!-- CERTIFICATIONS -->
+        <section class="section" id="certifications">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">CONTINUOUS LEARNING</p>
+                    <h2>Certifications.</h2>
+                </div>
 
-            <div class="contact-panel">
-                <div>
-                    <p class="section-kicker">Have an opportunity or an interesting problem?</p>
-                    <h2>Let’s make<br><span>something useful.</span></h2>
-                    <p class="contact-copy">I’m interested in opportunities across AI, automation, data and business
-                        technology.</p>
+                <div class="certification-list">
 
-                    <div class="social-links">
-                        <a href="Assets/Delicate_Matsilele_AI_Engineer_CV.pdf" target="_blank">Download CV ↓</a>
-                        <a href="https://github.com/DelicateM" target="_blank" rel="noopener">GitHub ↗</a>
-                        <a href="https://www.linkedin.com/in/delicate-matsilele-929946302" target="_blank"
-                            rel="noopener">LinkedIn ↗</a>
-                    </div>
+                    <article class="certification-item">
+                        <div>
+                            <h3>Advanced Web Development</h3>
+                            <p>SheCodes</p>
+                        </div>
+                        <span>2024</span>
+                    </article>
+
+                    <article class="certification-item">
+                        <div>
+                            <h3>Oracle Cloud Infrastructure Foundations Associate</h3>
+                            <p>Oracle</p>
+                        </div>
+                        <span>2025</span>
+                    </article>
+
+                    <article class="certification-item">
+                        <div>
+                            <h3>Introduction to AI</h3>
+                            <p>Cisco & IBM</p>
+                        </div>
+                        <span>2025</span>
+                    </article>
+
+                    <article class="certification-item">
+                        <div>
+                            <h3>Career Essentials in Business Analysis</h3>
+                            <p>Microsoft & LinkedIn</p>
+                        </div>
+                        <span>2026</span>
+                    </article>
+
+                    <article class="certification-item">
+                        <div>
+                            <h3>Generative AI</h3>
+                            <p>LinkedIn Learning</p>
+                        </div>
+                        <span>2026</span>
+                    </article>
+
+                    <article class="certification-item">
+                        <div>
+                            <h3>Agentic AI</h3>
+                            <p>LinkedIn Learning</p>
+                        </div>
+                        <span>2026</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section section-tinted" id="contact">
+            <div class="container contact-container">
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2>Have something in mind?</h2>
+                    <p class="section-intro">
+                        I'm open to opportunities, collaborations and conversations
+                        around technology, business and innovation.
+                    </p>
                 </div>
 
                 <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field"
                     class="contact-form">
+
                     <input type="hidden" name="form-name" value="contact">
-                    <p class="hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
 
-                    <label for="name">Your name</label>
-                    <input id="name" name="name" type="text" placeholder="Name" required>
+                    <p class="hidden-field">
+                        <label>Do not fill this out:
+                            <input name="bot-field">
+                        </label>
+                    </p>
 
-                    <label for="email">Email address</label>
-                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                    <div class="form-field">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
 
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Tell me what you have in mind..."
-                        required></textarea>
+                    <div class="form-field">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
 
-                    <button class="button button-primary" type="submit">Send message <span>↗</span></button>
-                    <p class="form-note">The form is configured for Netlify Forms.</p>
+                    <div class="form-field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message..."
+                            required></textarea>
+                    </div>
+
+                    <button class="button button-primary submit-button" type="submit">
+                        Send message
+                    </button>
                 </form>
+
+                <div class="contact-links">
+                    <a href="https://github.com/DelicateM" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/delicate-matsilele-929946302" target="_blank"
+                        rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="mailto:">Email me</a>
+                </div>
             </div>
         </section>
+
     </main>
 
     <footer class="site-footer">
-        <a class="brand" href="#home"><span class="brand-mark">DM</span><span>DELICATE MATSILELE</span></a>
-        <p>Built with curiosity and a commitment to continuous learning.</p>
-        <span>© <span id="year">2026</span> Delicate Matsilele</span>
+        <div class="container footer-content">
+            <p>© <span id="footerYear">2027</span> Delicate Matsilele</p>
+            <a href="#home">Back to top ↑</a>
+        </div>
     </footer>
 
-    <script src="JavaScript/index.js"></script>
 </body>
 
 </html>

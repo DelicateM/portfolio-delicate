@@ -1,67 +1,45 @@
 
 document.addEventListener("DOMContentLoaded", () => {
-  // Mobile navigation
-  const menuToggle = document.querySelector(".menu-toggle");
-  const navigation = document.querySelector(".main-nav");
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+  const footerYear = document.getElementById("footerYear");
 
-  if (menuToggle && navigation) {
+  // Keep the footer year at 2027.
+  if (footerYear) {
+    footerYear.textContent = "2027";
+  }
+
+  // Mobile navigation.
+  if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
-      const isOpen = navigation.classList.toggle("open");
+      const isOpen = navLinks.classList.toggle("active");
 
       menuToggle.setAttribute("aria-expanded", String(isOpen));
       menuToggle.setAttribute(
         "aria-label",
-        isOpen ? "Close navigation" : "Open navigation"
+        isOpen ? "Close navigation menu" : "Open navigation menu"
       );
     });
 
-    // Close the mobile menu after selecting a section
-    navigation.querySelectorAll("a").forEach(link => {
+    // Close the menu after selecting a navigation link.
+    navLinks.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
-        navigation.classList.remove("open");
+        navLinks.classList.remove("active");
         menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
       });
     });
 
-    // Close the menu when clicking outside it
-    document.addEventListener("click", event => {
-      const clickedInsideMenu = navigation.contains(event.target);
+    // Close the menu when clicking outside it.
+    document.addEventListener("click", (event) => {
+      const clickedInsideMenu = navLinks.contains(event.target);
       const clickedToggle = menuToggle.contains(event.target);
 
       if (!clickedInsideMenu && !clickedToggle) {
-        navigation.classList.remove("open");
+        navLinks.classList.remove("active");
         menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
       }
     });
   }
-
-  // Automatically update the footer year
-  const yearElement = document.getElementById("year");
-
-  if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
-  }
-
-  // Smooth scrolling for internal navigation links
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener("click", event => {
-      const targetId = link.getAttribute("href");
-
-      if (!targetId || targetId === "#") return;
-
-      const target = document.querySelector(targetId);
-
-      if (target) {
-        event.preventDefault();
-
-        target.scrollIntoView({
-          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-            ? "auto"
-            : "smooth"
-        });
-      }
-    });
-  });
 });
